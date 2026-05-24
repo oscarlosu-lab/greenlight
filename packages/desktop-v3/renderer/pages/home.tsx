@@ -66,6 +66,9 @@ console.log('Authentication status in _app:', { isAuthenticated, isAuthenticatin
 
                     <button onClick={ping}>Ping</button>
                     <button onClick={getVersion}>getVersion</button>
+
+
+                    <pre>{ JSON.stringify(authState, null, 2) }</pre>
                   </div>
                 </div>
               </div>
