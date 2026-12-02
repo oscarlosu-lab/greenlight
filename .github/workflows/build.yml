@@ -16,6 +16,7 @@ on:
       - main-v2
     paths:
       - 'packages/**'
+      - 'docs/**'
       - 'yarn.lock'
       - '.github/workflows/*.yml'
   workflow_dispatch:
