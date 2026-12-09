@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.6.1 (2026-12-08) — Streaming, Platform Resilience & Security Updates
+- **xCloud Disconnect & Catalog Resilience**: Improved xCloud disconnect reason handling and added catalog schema fallback for malformed or partial responses.
+- **macOS & Wayland Resilience**: Improved macOS Steam Input / gamepad handling and hardened Wayland window restore behavior.
+- **Security & Packaging**: Patched 52 Dependabot vulnerabilities, upgraded `electron-builder` to `26.18.0`, and refreshed the Hallmark `docs/` landing portal.
+
 ## v2.6.0 (2026-11-26) — Cross-Platform Edition
 - **Linux Hardware Acceleration & Wayland**: enabled `VaapiVideoDecoder`, `VaapiVideoDecodeLinuxGL`, `UseOzonePlatform`, and `ozone-platform-hint=auto` on Linux (`main/application.ts`) plus `--socket=wayland` in Flatpak manifest (`io.github.unknownskl.greenlight.yml`).
 - **macOS Microphone Entitlements**: added `resources/entitlements.mac.plist`, `NSMicrophoneUsageDescription` in `electron-builder.yml`, and `getMicrophoneAccess` / `askMicrophoneAccess` / `openMicrophoneSettings` IPC handlers (`main/ipc/app.ts`).
