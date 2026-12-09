@@ -19,7 +19,7 @@ _DISCLAIMER: Greenlight is not affiliated with Microsoft, Xbox, or Moonlight. Al
 
 ---
 
-## Ahead of Upstream (`v2.5.1` vs `unknownskl v2.4.2`)
+## Ahead of Upstream (`v2.6.1` vs `unknownskl v2.4.2`)
 
 | Area | What this fork adds over upstream `v2.4.2` |
 |---|---|
@@ -35,7 +35,7 @@ See [CHANGELOG.md](CHANGELOG.md) and [the project website](https://oscarlosu-lab
 
 ## Install (Windows)
 
-- **Installer / Portable ZIP**: Download `Greenlight Setup 2.5.1.exe` or `Greenlight-2.5.1-win.zip` from [Releases](https://github.com/oscarlosu-lab/greenlight/releases).
+- **Installer / Portable ZIP**: Download `Greenlight-Setup-2.6.1.exe` or `Greenlight-2.6.1-win.zip` (plus Linux AppImage/DEB/Flatpak and macOS Universal DMG) from [Releases](https://github.com/oscarlosu-lab/greenlight/releases).
 - **Compile from source**: see [Local Development](#local-development).
 
 ---

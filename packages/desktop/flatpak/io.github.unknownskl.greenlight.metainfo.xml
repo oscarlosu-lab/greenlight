@@ -22,6 +22,22 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.6.1" date="2026-12-08">
+      <description>
+        <ul>
+          <li>xCloud disconnect reason handling and catalog schema fallback resilience.</li>
+          <li>macOS Steam Input / gamepad compatibility and Wayland window restore hardening.</li>
+          <li>52 Dependabot security updates and electron-builder 26.18.0 upgrade.</li>
+        </ul>
+      </description>
+    </release>
+    <release version="2.6.0" date="2026-11-26">
+      <description>
+        <ul>
+          <li>Cross-Platform Edition: Linux VA-API &amp; Wayland support, macOS microphone entitlements, and configurable Remote Play public port.</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.4.2" date="2026-05-24">
      <description>
         <ul>
